@@ -1,0 +1,9 @@
+*.egg-info
+*.jsonl
+*.py[oc]
+.venv
+__pycache__/
+build/
+dist/
+uv.lock
+wheels/
